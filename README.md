@@ -1,7 +1,3 @@
-[![make.fun](https://make.fun/badge/stocks-race-24h-20261202-0400.svg)](https://make.fun/c/stocks-race-24h-20261202-0400)
-[![rank](https://make.fun/badge/stocks-race-24h-20261202-0400/asyrof-uye/stocks-race-24h-20261202-0400-v1/rank.svg)](https://make.fun/c/stocks-race-24h-20261202-0400)
-[![reward](https://make.fun/badge/stocks-race-24h-20261202-0400/asyrof-uye/stocks-race-24h-20261202-0400-v1/reward.svg)](https://make.fun/c/stocks-race-24h-20261202-0400)
-
 # stock-trend — a tokenized-stock trading bot for the make.fun stocks race
 
 A long-only bot that trades NVDAX, QQQX, SPYX and TSLAX on 1-minute bars
